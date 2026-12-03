@@ -1,8 +1,3 @@
-#!/usr/bin/env bash
-# Commandes du TP4 – à lancer depuis la racine tp-docker/
-# Usage : copie/colle bloc par bloc (les parties interactives sont marquées [INTERACTIF])
-# Chaque bloc est suivi d'un "# Q.." : note ce que tu observes pour ta réponse.
-
 ############ EXERCICE 1 – partie C (nginx) ############
 docker run -d --name web -p 8080:80 nginx
 curl http://localhost:8080                      # page "Welcome to nginx!"
